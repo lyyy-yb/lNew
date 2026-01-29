@@ -1,0 +1,243 @@
+.container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.clearButton {
+  color: #ff4d4f;
+}
+
+.historyList {
+  flex: 1;
+}
+
+.conversationCard {
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-color) !important;
+  margin-bottom: 16px;
+  padding: 20px;
+}
+
+.conversationContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.conversationInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  flex: 1;
+}
+
+.conversationAvatar {
+  font-size: 24px;
+  background: var(--bg-color-secondary) !important;
+  border: 1px solid var(--border-color);
+}
+
+.conversationDetails {
+  flex: 1;
+}
+
+.conversationTitle {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--text-color);
+  margin: 0 0 8px 0;
+}
+
+.conversationText {
+  font-size: 14px;
+  color: var(--text-color-secondary);
+  margin: 0 0 12px 0;
+  line-height: 1.4;
+}
+
+.conversationMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-color-secondary);
+}
+
+.timeIcon {
+  font-size: 12px;
+  color: var(--text-color-secondary);
+}
+
+.conversationTime {
+  color: var(--text-color-secondary);
+}
+
+.conversationActions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.continueButton {
+  background: var(--button-primary-bg) !important;
+  border-color: var(--button-primary-bg) !important;
+  padding: 6px 20px;
+  
+  &:hover {
+    background: var(--button-primary-hover) !important;
+    border-color: var(--button-primary-hover) !important;
+  }
+}
+
+.deleteButton {
+  color: #ff4d4f;
+}
+
+.empty {
+  padding: 64px 0;
+  text-align: center;
+}
+
+/* 对话详情模态框样式 */
+.conversationMessages {
+  max-height: 500px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-color-secondary);
+}
+
+.message {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.userMessage {
+  align-items: flex-end;
+}
+
+.assistantMessage {
+  align-items: flex-start;
+}
+
+.messageContent {
+  max-width: 80%;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+}
+
+.userMessage .messageContent {
+  background: var(--primary-color);
+  color: white;
+}
+
+.messageRole {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.userMessage .messageRole {
+  color: var(--primary-color);
+}
+
+.assistantMessage .messageRole {
+  color: var(--text-color-secondary);
+}
+
+.userMessage .messageText {
+  color: white;
+}
+
+.messageText {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 4px;
+  white-space: pre-wrap;
+}
+
+.messageTime {
+  font-size: 10px;
+  color: var(--text-color-secondary);
+  text-align: right;
+}
+
+.userMessage .messageTime {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.messageInputContainer {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.messageInput {
+  flex: 1;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+  padding: 12px;
+  resize: none;
+  background: var(--bg-color) !important;
+  color: var(--text-color) !important;
+}
+
+.sendButton {
+  background: var(--button-primary-bg) !important;
+  border-color: var(--button-primary-bg) !important;
+  height: 40px;
+  align-self: flex-end;
+  
+  &:hover {
+    background: var(--button-primary-hover) !important;
+    border-color: var(--button-primary-hover) !important;
+  }
+}
+
+// 深色模式适配
+:global(.dark) {
+  .conversationCard {
+    background: var(--bg-color-secondary) !important;
+  }
+  
+  .conversationAvatar {
+    background: var(--bg-color) !important;
+  }
+  
+  .conversationTitle {
+    color: var(--text-color);
+  }
+  
+  .conversationText {
+    color: var(--text-color-secondary);
+  }
+  
+  .conversationTime {
+    color: var(--text-color-secondary);
+  }
+}

@@ -1,0 +1,128 @@
+.container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.addButton {
+  background: var(--button-primary-bg) !important;
+  border-color: var(--button-primary-bg) !important;
+  
+  &:hover {
+    background: var(--button-primary-hover) !important;
+    border-color: var(--button-primary-hover) !important;
+  }
+}
+
+.knowledgeList {
+  flex: 1;
+}
+
+.knowledgeCard {
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-color) !important;
+  margin-bottom: 16px;
+}
+
+.knowledgeContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.knowledgeInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+.knowledgeIcon {
+  font-size: 24px;
+  color: var(--text-color-secondary);
+}
+
+.knowledgeDetails {
+  flex: 1;
+}
+
+.knowledgeTitle {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--text-color);
+  margin: 0 0 8px 0;
+}
+
+.knowledgeMeta {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--text-color-secondary);
+}
+
+.knowledgeType {
+  background: var(--bg-color-secondary);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.knowledgeSize {
+  color: var(--text-color-secondary);
+}
+
+.knowledgeUpdated {
+  color: var(--text-color-secondary);
+}
+
+.knowledgeActions {
+  display: flex;
+  gap: 8px;
+}
+
+.actionButton {
+  color: var(--text-color-secondary);
+}
+
+.upload {
+  margin-bottom: 16px;
+}
+
+.empty {
+  padding: 64px 0;
+  text-align: center;
+}
+
+// 深色模式适配
+:global(.dark) {
+  .knowledgeCard {
+    background: var(--bg-color-secondary) !important;
+  }
+  
+  .knowledgeType {
+    background: var(--bg-color);
+  }
+  
+  .knowledgeTitle {
+    color: var(--text-color);
+  }
+  
+  .knowledgeMeta {
+    color: var(--text-color-secondary);
+  }
+}

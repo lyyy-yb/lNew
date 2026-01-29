@@ -1,0 +1,199 @@
+/* 全局样式重置 */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.layout {
+  --primary-color: #722ed1;
+  --text-color: #333;
+  --text-color-secondary: #666;
+  --bg-color: #fff;
+  --bg-color-secondary: #f5f5f5;
+  --border-color: #e8e8e8;
+  --header-bg: #fff;
+  --sider-bg: #fff;
+  --logo-text: #333;
+  --menu-bg: #fff;
+  --menu-text: #333;
+  --menu-selected-bg: rgba(114, 46, 209, 0.2);
+  --menu-selected-text: #722ed1;
+  --button-primary-bg: #722ed1;
+  --button-primary-hover: #5a1fbb;
+  --node-bg: #e6f7ff;
+  --node-border: #1890ff;
+  --node-text: #1890ff;
+  --node-highlight-bg: #fff7e6;
+  --node-highlight-border: #fa8c16;
+  --node-highlight-text: #fa8c16;
+  
+  &.dark {
+    --primary-color: #722ed1;
+    --text-color: #fff;
+    --text-color-secondary: #b3b3b3;
+    --bg-color: #000;
+    --bg-color-secondary: #141414;
+    --border-color: #262626;
+    --header-bg: #000;
+    --sider-bg: #000;
+    --logo-text: #fff;
+    --menu-bg: #000;
+    --menu-text: #fff;
+    --menu-selected-bg: rgba(114, 46, 209, 0.2);
+    --menu-selected-text: #722ed1;
+    --button-primary-bg: #722ed1;
+    --button-primary-hover: #5a1fbb;
+    --node-bg: rgba(114, 46, 209, 0.2);
+    --node-border: #722ed1;
+    --node-text: #722ed1;
+    --node-highlight-bg: rgba(250, 140, 22, 0.2);
+    --node-highlight-border: #fa8c16;
+    --node-highlight-text: #fa8c16;
+  }
+}
+
+.sider {
+  background: var(--sider-bg) !important;
+  border-right: 1px solid var(--border-color);
+}
+
+.logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  margin-bottom: 20px;
+  
+  .logoIcon {
+    font-size: 24px;
+    margin-right: 12px;
+  }
+  
+  .logoText {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--logo-text);
+  }
+  
+  .logoSubtext {
+    font-size: 12px;
+    color: var(--text-color-secondary);
+    margin-left: 4px;
+  }
+}
+
+.menu {
+  background: var(--menu-bg) !important;
+  border-right: none !important;
+  
+  .ant-menu-item {
+    color: var(--menu-text) !important;
+    margin: 8px 12px !important;
+    border-radius: 8px !important;
+    height: 40px !important;
+    line-height: 40px !important;
+    
+    &:hover {
+      background-color: var(--bg-color-secondary) !important;
+    }
+    
+    &.ant-menu-item-selected {
+      background-color: var(--menu-selected-bg) !important;
+      color: var(--menu-selected-text) !important;
+    }
+  }
+  
+  .ant-menu-item-icon {
+    color: var(--menu-text) !important;
+  }
+  
+  .ant-menu-item-selected .ant-menu-item-icon {
+    color: var(--menu-selected-text) !important;
+  }
+}
+
+// 深色模式下的菜单项悬停效果
+.layout.dark {
+  .menu {
+    .ant-menu-item {
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.1) !important;
+      }
+    }
+  }
+}
+
+.menuItem {
+  margin: 8px 0 !important;
+}
+
+.newButton {
+  background: var(--button-primary-bg) !important;
+  border-color: var(--button-primary-bg) !important;
+  
+  &:hover {
+    background: var(--button-primary-hover) !important;
+    border-color: var(--button-primary-hover) !important;
+  }
+}
+
+.mainLayout {
+  background: var(--bg-color) !important;
+}
+
+.header {
+  background: var(--header-bg) !important;
+  border-bottom: 1px solid var(--border-color);
+  padding: 0 24px !important;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 64px !important;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.themeToggle {
+  color: var(--text-color) !important;
+  font-size: 16px;
+}
+
+.contactButton {
+  color: var(--text-color) !important;
+}
+
+.loginButton {
+  background: var(--button-primary-bg) !important;
+  border-color: var(--button-primary-bg) !important;
+  
+  &:hover {
+    background: var(--button-primary-hover) !important;
+    border-color: var(--button-primary-hover) !important;
+  }
+}
+
+.content {
+  margin: 24px !important;
+  padding: 24px !important;
+  background: var(--bg-color) !important;
+  border-radius: 8px !important;
+  min-height: 280px !important;
+  color: var(--text-color) !important;
+  border: 1px solid var(--border-color);
+}
+
+/* 深色模式 */
+.layout.dark {
+  .content {
+    background: var(--bg-color-secondary) !important;
+  }
+  
+  .header {
+    background: var(--header-bg) !important;
+  }
+}

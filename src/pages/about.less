@@ -1,0 +1,119 @@
+.container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.aboutCard {
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-color) !important;
+  padding: 20px;
+  flex: 1;
+}
+
+.aboutContent {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.companyInfo {
+  margin-bottom: 20px;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--text-color);
+  margin: 0 0 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sectionIcon {
+  font-size: 18px;
+  color: var(--primary-color);
+}
+
+.companyDesc {
+  font-size: 14px;
+  color: var(--text-color-secondary);
+  margin: 0 0 16px 0;
+  line-height: 1.5;
+}
+
+.divider {
+  margin: 24px 0;
+  border-color: var(--border-color);
+}
+
+.contactInfo {
+  margin-top: 20px;
+}
+
+.contactItems {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contactIcon {
+  font-size: 16px;
+  color: var(--primary-color);
+  width: 20px;
+  text-align: center;
+}
+
+.contactText {
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.versionInfo {
+  margin-top: 20px;
+}
+
+.versionDesc {
+  font-size: 14px;
+  color: var(--text-color-secondary);
+  margin: 0 0 8px 0;
+}
+
+// 深色模式适配
+:global(.dark) {
+  .aboutCard {
+    background: var(--bg-color-secondary) !important;
+  }
+  
+  .companyDesc {
+    color: var(--text-color-secondary);
+  }
+  
+  .contactText {
+    color: var(--text-color);
+  }
+  
+  .versionDesc {
+    color: var(--text-color-secondary);
+  }
+}
